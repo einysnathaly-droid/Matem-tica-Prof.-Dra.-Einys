@@ -1,0 +1,6 @@
+{
+  "name": "Curso de Lógica y Matemática",
+  "description": "Un curso interactivo de lógica matemática y técnicas de demostración con tutor de IA, tablas de verdad interactivas y ejercicios prácticos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
